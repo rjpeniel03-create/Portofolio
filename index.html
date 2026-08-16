@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Prénom Nom — Développeur Web</title>
+<meta name="description" content="Portfolio de développeur web — projets, compétences et articles." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<header class="nav" id="top">
+  <div class="nav-inner">
+    <a href="#top" class="nav-logo">PN<span class="dot">.</span></a>
+    <nav class="nav-links">
+      <a href="#about">À propos</a>
+      <a href="#skills">Compétences</a>
+      <a href="#projects">Projets</a>
+      <a href="#blog">Articles</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="nav-cta">Me contacter</a>
+    <button class="nav-burger" id="navBurger" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">/// disponible pour de nouvelles missions</p>
+      <h1>Bonjour, je suis <span class="accent">Prénom Nom</span><br>Développeur Web Full-Stack</h1>
+      <p class="hero-sub">Je conçois et développe des interfaces web rapides, accessibles et soignées — du prototype à la mise en production.</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">Voir mes projets</a>
+        <a href="#contact" class="btn btn-ghost">Me contacter</a>
+      </div>
+    </div>
+
+    <!-- Signature element: mock terminal -->
+    <div class="terminal" aria-hidden="true">
+      <div class="terminal-bar">
+        <span class="tdot red"></span><span class="tdot yellow"></span><span class="tdot green"></span>
+        <span class="terminal-title">whoami.sh</span>
+      </div>
+      <div class="terminal-body">
+        <p><span class="prompt">$</span> whoami</p>
+        <p class="typed" id="typedLine"></p>
+        <p><span class="prompt">$</span> <span class="cursor">▌</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section" id="about">
+    <p class="section-eyebrow">01 — À propos</p>
+    <div class="about-grid">
+      <h2>Curieux, rigoureux, et attaché au détail qui change tout.</h2>
+      <div class="about-text">
+        <p>Je m'appelle <strong>Prénom Nom</strong>, développeur web basé en France. Je travaille sur des projets allant du site vitrine à l'application web complète, avec une attention particulière portée à la performance et à l'expérience utilisateur.</p>
+        <p>Mon approche : comprendre le besoin réel avant d'écrire une ligne de code, livrer des interfaces propres et maintenables, et itérer avec des retours concrets.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="section" id="skills">
+    <p class="section-eyebrow">02 — Compétences</p>
+    <h2>Une stack pensée pour livrer vite, sans sacrifier la qualité.</h2>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h3>Frontend</h3>
+        <div class="tags">
+          <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h3>Backend</h3>
+        <div class="tags">
+          <span>Node.js</span><span>Express</span><span>REST API</span><span>SQL</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h3>Outils</h3>
+        <div class="tags">
+          <span>Git</span><span>GitHub</span><span>VS Code</span><span>Figma</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="section" id="projects">
+    <p class="section-eyebrow">03 — Projets</p>
+    <h2>Une sélection de projets récents.</h2>
+    <div class="projects-grid">
+
+      <article class="project-card">
+        <div class="project-tag">Site e-commerce</div>
+        <h3>Elonga</h3>
+        <p>Site vitrine mode avec catalogue produits et panier dynamique en JavaScript.</p>
+        <div class="project-links">
+          <a href="#">Voir le code →</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-tag">Application web</div>
+        <h3>Nom du projet</h3>
+        <p>Courte description du projet : le problème résolu, la stack utilisée, le résultat.</p>
+        <div class="project-links">
+          <a href="#">Voir le code →</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-tag">Outil / script</div>
+        <h3>Nom du projet</h3>
+        <p>Courte description du projet : le problème résolu, la stack utilisée, le résultat.</p>
+        <div class="project-links">
+          <a href="#">Voir le code →</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===== BLOG / ARTICLES ===== -->
+  <section class="section" id="blog">
+    <p class="section-eyebrow">04 — Articles</p>
+    <h2>Notes techniques &amp; retours d'expérience.</h2>
+    <div class="blog-grid">
+
+      <article class="blog-card">
+        <p class="blog-date">À venir</p>
+        <h3>Titre de l'article</h3>
+        <p>Résumé de l'article en une ou deux phrases pour donner envie de lire la suite.</p>
+        <a href="#" class="blog-link">Lire l'article →</a>
+      </article>
+
+      <article class="blog-card">
+        <p class="blog-date">À venir</p>
+        <h3>Titre de l'article</h3>
+        <p>Résumé de l'article en une ou deux phrases pour donner envie de lire la suite.</p>
+        <a href="#" class="blog-link">Lire l'article →</a>
+      </article>
+
+      <article class="blog-card">
+        <p class="blog-date">À venir</p>
+        <h3>Titre de l'article</h3>
+        <p>Résumé de l'article en une ou deux phrases pour donner envie de lire la suite.</p>
+        <a href="#" class="blog-link">Lire l'article →</a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section contact" id="contact">
+    <p class="section-eyebrow">05 — Contact</p>
+    <h2>Un projet en tête ? Parlons-en.</h2>
+    <p class="contact-sub">Réponse sous 48h — écrivez-moi directement ou via le formulaire.</p>
+
+    <form class="contact-form" id="contactForm">
+      <div class="form-row">
+        <label for="name">Nom</label>
+        <input type="text" id="name" name="name" required />
+      </div>
+      <div class="form-row">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required />
+      </div>
+      <div class="form-row">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">Envoyer le message</button>
+      <p class="form-status" id="formStatus"></p>
+    </form>
+
+    <div class="social-links">
+      <a href="mailto:contact@example.com">Email</a>
+      <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>© 2026 Prénom Nom — Construit avec HTML, CSS &amp; JavaScript.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

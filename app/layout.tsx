@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Space_Grotesk, Inter, JetBrains_Mono } from "next/font/google";
 import SmoothScroll from "@/components/SmoothScroll";
 import ScrollInk from "@/components/ScrollInk";
+import { siteUrl } from "@/data/site";
 import "./globals.css";
 
 const display = Space_Grotesk({
@@ -20,9 +21,16 @@ const mono = JetBrains_Mono({
   variable: "--font-jetbrains",
 });
 
+const title = "Peniel DEJEANNOT — Développeur Web";
+const description =
+  "Portfolio de Peniel DEJEANNOT, développeur web en France : projets, compétences et contact.";
+
 export const metadata: Metadata = {
-  title: "Peniel DEJEANNOT — Développeur Web",
-  description: "Portfolio de développeur web — projets, compétences et articles.",
+  metadataBase: new URL(siteUrl),
+  title,
+  description,
+  alternates: { canonical: "/" },
+  openGraph: { title, description, url: "/", locale: "fr_FR", type: "website" },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

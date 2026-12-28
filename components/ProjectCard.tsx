@@ -47,14 +47,13 @@ export default function ProjectCard({ project, index }: Props) {
         <div className="project-tag">{project.tag}</div>
         <h3>{project.title}</h3>
         <p>{project.text}</p>
-        <div className="project-links">
-          <a
-            href={project.href ?? "#"}
-            {...(project.href ? { target: "_blank", rel: "noopener" } : {})}
-          >
-            Voir le code →
-          </a>
-        </div>
+        {project.href && (
+          <div className="project-links">
+            <a href={project.href} target="_blank" rel="noopener">
+              Voir le code →
+            </a>
+          </div>
+        )}
       </div>
     </article>
   );

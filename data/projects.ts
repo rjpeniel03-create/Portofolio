@@ -5,7 +5,7 @@ export type Project = {
   /** Chemin de l'image, depuis le dossier `public`. Exemple : "/projects/elonga.jpg"
    *  Laissez vide (ou supprimez la ligne) pour garder le visuel bleu par défaut. */
   image?: string;
-  /** Lien du bouton « Voir le code » (GitHub, site en ligne...). */
+  /** Lien du bouton « Voir le code » (GitHub, site en ligne...). Sans lien, le bouton est masqué. */
   href?: string;
 };
 
@@ -29,5 +29,6 @@ export const projects: Project[] = [
     tag: "Site personnel",
     title: "Portfolio",
     text: "Ce site : un portfolio animé et responsive, développé avec Next.js, React et TypeScript.",
+    href: "https://github.com/rjpeniel03-create/Portofolio/tree/nextjs",
   },
 ];

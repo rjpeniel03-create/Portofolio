@@ -18,7 +18,7 @@ export const projects: Project[] = [
     title: "Elonga",
     text: "Site vitrine mode avec catalogue produits et panier dynamique en JavaScript.",
     // image: "/projects/elonga.jpg",
-    // href: "https://github.com/rjpeniel03-create/Elonga",
+    href: "https://github.com/rjpeniel03-create/Elonga",
   },
   {
     tag: "Démo interactive",
